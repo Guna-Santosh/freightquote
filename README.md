@@ -2,6 +2,16 @@
 
 This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 19.2.22.
 
+## Live app
+
+https://freightquote-pro.vercel.app/
+
+Quotes shown are mock data, not live carrier rates.
+
+## Deployment
+
+`.github/workflows/deploy.yml` deploys to Vercel: pull requests to `main` get a preview, and pushes to `main` go to production. It needs the repository secrets `VERCEL_TOKEN`, `VERCEL_ORG_ID` and `VERCEL_PROJECT_ID`.
+
 ## Development server
 
 To start a local development server, run:
